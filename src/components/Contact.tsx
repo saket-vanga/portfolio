@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 import { motion } from 'framer-motion';
-import { Mail, Phone, MapPin, Send, CheckCircle, AlertCircle } from 'lucide-react';
+import { Mail, MapPin, Send, CheckCircle, AlertCircle } from 'lucide-react';
 
 /**
  * Contact section component with contact form and information
@@ -75,7 +75,7 @@ export default function Contact() {
       opacity: 1,
       transition: {
         duration: 0.6,
-        ease: 'easeOut',
+        ease: 'easeOut' as const,
       },
     },
   };
@@ -116,8 +116,8 @@ export default function Contact() {
             </h2>
             <div className="w-24 h-1 bg-blue-600 mx-auto rounded-full mb-4"></div>
             <p className="text-lg text-gray-600 dark:text-gray-400 max-w-2xl mx-auto">
-              Have a project in mind or want to collaborate? I'd love to hear from you. 
-              Send me a message and I'll respond as soon as possible.
+              Have a project in mind or want to collaborate? I&apos;d love to hear from you. 
+              Send me a message and I&apos;ll respond as soon as possible.
             </p>
           </motion.div>
 
@@ -126,10 +126,10 @@ export default function Contact() {
             <motion.div variants={itemVariants} className="space-y-8">
               <div>
                 <h3 className="text-2xl font-bold text-gray-900 dark:text-white mb-6">
-                  Let's Connect
+                  Let&apos;s Connect
                 </h3>
                 <p className="text-gray-600 dark:text-gray-400 mb-8 leading-relaxed">
-                  I'm always interested in new opportunities and exciting projects. 
+                  I&apos;m always interested in new opportunities and exciting projects. 
                   Whether you have a question, want to work together, or just want to say hi, 
                   feel free to reach out!
                 </p>
@@ -285,7 +285,7 @@ export default function Contact() {
                     className="flex items-center gap-2 p-4 bg-green-100 dark:bg-green-900/30 text-green-800 dark:text-green-300 rounded-lg"
                   >
                     <CheckCircle className="h-5 w-5" />
-                    <span>Message sent successfully! I'll get back to you soon.</span>
+                    <span>Message sent successfully! I&apos;ll get back to you soon.</span>
                   </motion.div>
                 )}
 

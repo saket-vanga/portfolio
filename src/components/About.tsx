@@ -31,7 +31,7 @@ export default function About() {
       opacity: 1,
       transition: {
         duration: 0.6,
-        ease: 'easeOut',
+        ease: 'easeOut' as const,
       },
     },
   };
@@ -92,15 +92,15 @@ export default function About() {
             <motion.div variants={itemVariants} className="space-y-6">
               <div className="space-y-4">
                 <h3 className="text-2xl sm:text-3xl font-bold text-gray-900 dark:text-white">
-                  Hi, I'm Saket Vanga! 👋
+                  Hi, I&apos;m Saket Vanga! 👋
                 </h3>
                 <p className="text-lg text-gray-600 dark:text-gray-300 leading-relaxed">
-                  I'm a passionate developer who loves building interactive and practical websites. 
+                  I&apos;m a passionate developer who loves building interactive and practical websites. 
                   I enjoy experimenting with new ideas, solving problems through code, and creating 
                   projects that not only work well but also look and feel great.
                 </p>
                 <p className="text-lg text-gray-600 dark:text-gray-300 leading-relaxed">
-                  My journey in tech is driven by curiosity, and I'm always looking for ways to 
+                  My journey in tech is driven by curiosity, and I&apos;m always looking for ways to 
                   sharpen my skills while keeping up with the latest trends in web development. 
                   Beyond coding, I enjoy following Formula 1, diving into home automation, and 
                   exploring how everyday life can be made smarter with technology.

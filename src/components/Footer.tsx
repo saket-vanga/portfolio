@@ -1,4 +1,4 @@
-import { Github, Linkedin, Mail, Twitter } from 'lucide-react';
+import { Github, Mail } from 'lucide-react';
 
 /**
  * Footer component with social media links and copyright
@@ -63,7 +63,7 @@ export default function Footer() {
         <div className="mt-8 pt-8 border-t border-gray-200 dark:border-gray-700">
           <div className="text-center">
             <p className="text-xs text-gray-500 dark:text-gray-500">
-              Thank you for visiting my portfolio! Feel free to reach out if you'd like to collaborate.
+              Thank you for visiting my portfolio! Feel free to reach out if you&apos;d like to collaborate.
             </p>
           </div>
         </div>

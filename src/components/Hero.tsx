@@ -31,7 +31,7 @@ export default function Hero() {
       opacity: 1,
       transition: {
         duration: 0.6,
-        ease: 'easeOut',
+        ease: 'easeOut' as const,
       },
     },
   };
@@ -63,7 +63,7 @@ export default function Hero() {
           {/* Greeting */}
           <motion.div variants={itemVariants}>
             <p className="text-lg sm:text-xl text-blue-600 dark:text-blue-400 font-medium mb-4">
-              Hello, I'm
+              Hello, I&apos;m
             </p>
           </motion.div>
 
